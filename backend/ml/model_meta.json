@@ -1,0 +1,7 @@
+{
+  "model": "TF-IDF(word 1-3 + char 3-5) + LogisticRegression",
+  "train_samples": 1716,
+  "train_attacks": 1072,
+  "cv_f1_synthetic": 0.9995,
+  "sklearn_version": "1.9.1"
+}

@@ -1,0 +1,18 @@
+﻿# Start PostgreSQL with the project schema:
+# docker compose up -d
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: change_me_local_only
+      POSTGRES_DB: AI_Gateway
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./database/AI_Gatewaydb_final.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
